@@ -1,0 +1,90 @@
+{
+    "interface_version": 2,
+    "name": "MaaVic3",
+    "version": "0.1.0",
+    "title": "MaaVic3",
+    "github": "https://github.com/MaaXYZ/MaaFramework",
+    "controller": [
+        {
+            "name": "Vic3Win32",
+            "label": "$controller_vic3",
+            "type": "Win32",
+            "win32": {
+                "window_regex": "Victoria 3",
+                "class_regex": "SDL_app",
+                "screencap": "FramePool | PrintWindow",
+                "mouse": "SendMessageWithCursorPos",
+                "keyboard": "PostMessage"
+            }
+        }
+    ],
+    "resource": [
+        {
+            "name": "default",
+            "label": "$resource_default",
+            "path": ["assets/resource"]
+        }
+    ],
+    "task": [
+        {
+            "name": "ReadBureaucracy",
+            "label": "$task_bureaucracy",
+            "entry": "OCR_Bureaucracy"
+        },
+        {
+            "name": "ReadAuthority",
+            "label": "$task_authority",
+            "entry": "OCR_Authority"
+        },
+        {
+            "name": "ReadInfluence",
+            "label": "$task_influence",
+            "entry": "OCR_Influence"
+        },
+        {
+            "name": "ReadSupplyShips",
+            "label": "$task_supply_ships",
+            "entry": "OCR_SupplyShips"
+        },
+        {
+            "name": "ReadMoney",
+            "label": "$task_money",
+            "entry": "OCR_Money"
+        },
+        {
+            "name": "ReadGDP",
+            "label": "$task_gdp",
+            "entry": "OCR_GDP"
+        },
+        {
+            "name": "ReadLiteracy",
+            "label": "$task_literacy",
+            "entry": "OCR_Literacy"
+        },
+        {
+            "name": "ReadSoL",
+            "label": "$task_sol",
+            "entry": "OCR_SoL"
+        },
+        {
+            "name": "ReadPopulation",
+            "label": "$task_population",
+            "entry": "OCR_Population"
+        },
+        {
+            "name": "ReadRadicals",
+            "label": "$task_radicals",
+            "entry": "OCR_Radicals"
+        },
+        {
+            "name": "ReadLoyalists",
+            "label": "$task_loyalists",
+            "entry": "OCR_Loyalists"
+        },
+        {
+            "name": "ReadInfamy",
+            "label": "$task_infamy",
+            "entry": "OCR_Infamy"
+        }
+    ]
+}

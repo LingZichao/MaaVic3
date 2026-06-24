@@ -1,0 +1,108 @@
+{
+    "ReadTopbarState": {
+        "recognition": "DirectHit",
+        "action": "DoNothing",
+        "next": [
+            "OCR_Bureaucracy",
+            "OCR_Authority",
+            "OCR_Influence",
+            "OCR_SupplyShips",
+            "OCR_Money",
+            "OCR_GDP",
+            "OCR_Literacy",
+            "OCR_SoL",
+            "OCR_Population",
+            "OCR_Radicals",
+            "OCR_Loyalists",
+            "OCR_Infamy"
+        ],
+        "focus": {
+            "Node.Action.Starting": "Reading topbar state..."
+        }
+    },
+
+    "OCR_Bureaucracy": {
+        "recognition": "OCR",
+        "roi": [82, 3, 75, 25],
+        "replace": [["V", ""], ["v", ""]],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Authority": {
+        "recognition": "OCR",
+        "roi": [156, 3, 75, 25],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Influence": {
+        "recognition": "OCR",
+        "roi": [231, 3, 75, 25],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_SupplyShips": {
+        "recognition": "OCR",
+        "roi": [306, 3, 75, 25],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Money": {
+        "recognition": "OCR",
+        "roi": [360, 3, 110, 25],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_GDP": {
+        "recognition": "OCR",
+        "roi": [95, 29, 50, 20],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Literacy": {
+        "recognition": "OCR",
+        "roi": [155, 29, 50, 20],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_SoL": {
+        "recognition": "OCR",
+        "roi": [212, 29, 35, 20],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Population": {
+        "recognition": "OCR",
+        "roi": [260, 29, 40, 20],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Radicals": {
+        "recognition": "OCR",
+        "roi": [312, 29, 40, 20],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Loyalists": {
+        "recognition": "OCR",
+        "roi": [358, 29, 50, 20],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_Infamy": {
+        "recognition": "OCR",
+        "roi": [415, 29, 35, 20],
+        "action": "DoNothing",
+        "next": []
+    }
+}

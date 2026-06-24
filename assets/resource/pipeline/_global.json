@@ -1,0 +1,14 @@
+{
+    "BackToGame": {
+        "recognition": "DirectHit",
+        "action": "ClickKey",
+        "key": [27],
+        "post_wait_freezes": 1000,
+        "next": []
+    },
+    "WaitStable": {
+        "recognition": "DirectHit",
+        "action": "DoNothing",
+        "post_wait_freezes": 1500
+    }
+}
