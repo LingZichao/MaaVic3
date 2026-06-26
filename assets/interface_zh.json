@@ -1,0 +1,41 @@
+{
+    "controller_vic3": "Victoria 3",
+
+    "resource_default": "默认资源",
+
+    "task_bureaucracy": "读取官僚力",
+    "task_bureaucracy_desc": "OCR 顶栏官僚力数值",
+
+    "task_authority": "读取威望",
+    "task_authority_desc": "OCR 顶栏威望数值",
+
+    "task_influence": "读取影响力",
+    "task_influence_desc": "OCR 顶栏影响力数值",
+
+    "task_supply_ships": "读取商船",
+    "task_supply_ships_desc": "OCR 顶栏商船数值",
+
+    "task_money": "读取金钱",
+    "task_money_desc": "OCR 顶栏国库金钱数值",
+
+    "task_gdp": "读取GDP",
+    "task_gdp_desc": "OCR 顶栏 GDP 数值（需 hover 次级图标行）",
+
+    "task_literacy": "读取识字率",
+    "task_literacy_desc": "OCR 顶栏识字率（需 hover 次级图标行）",
+
+    "task_sol": "读取生活水平",
+    "task_sol_desc": "OCR 顶栏生活水平（需 hover 次级图标行）",
+
+    "task_population": "读取人口",
+    "task_population_desc": "OCR 顶栏人口（需 hover 次级图标行）",
+
+    "task_radicals": "读取激进派",
+    "task_radicals_desc": "OCR 顶栏激进派人数（需 hover 次级图标行）",
+
+    "task_loyalists": "读取忠诚派",
+    "task_loyalists_desc": "OCR 顶栏忠诚派人数（需 hover 次级图标行）",
+
+    "task_infamy": "读取恶名",
+    "task_infamy_desc": "OCR 顶栏恶名（值为 0 时隐藏，需 hover 次级图标行）"
+}

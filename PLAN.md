@@ -2,6 +2,12 @@
 
 > 基于 MaaFramework 的 Victoria 3 自动化辅助工具
 
+> **⚠️ 归档说明**：本文件为项目早期的分阶段开发计划，记录了阶段 0/1 的验证结论，
+> 保留作历史参考。当前项目的**权威入口文档**为 [`README.md`](./README.md)，
+> **权威开发指南**为 [`AGENTS.md`](./AGENTS.md)（含 .gui → ROI → pipeline → agent
+> 的完整工作流、各面板坐标速查、踩坑记录）。本计划中描述的目录结构（如 `construction.json` /
+> `economy.json` / `research.json` 等占位 pipeline）尚未落地，实际进度以仓库现状为准。
+
 ## 一、项目定位
 
 利用 **MaaFramework(图像识别 + 模拟输入 + Agent)** 实现 Victoria 3 的自动化运营。完全采用 CV 方法获取状态、模拟输入执行操作,不依赖内存读取(内存逆向不可靠,已放弃)。

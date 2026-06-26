@@ -1,0 +1,19 @@
+# 默认所有文本文件 LF 换行、统一 diff
+* text=auto eol=lf
+
+# 二进制不 diff、git-lfs 视情况（本项目暂不启用 LFS）
+*.onnx binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ico  binary
+*.pdf  binary
+*.zip  binary
+
+# 语言识别（GitHub 语言学统计）
+*.json linguist-language=JSON
+pipeline/*.json linguist-language=JSON
+*.py  linguist-language=Python
+
+# 大幅改动的生成文件标记为 generated，降低 review 噪音
+agent/data/building_names.py linguist-generated=true

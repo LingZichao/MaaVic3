@@ -1,9 +1,9 @@
 {
     "interface_version": 2,
     "name": "MaaVic3",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "title": "MaaVic3",
-    "github": "https://github.com/MaaXYZ/MaaFramework",
+    "github": "https://github.com/LingZichao/MaaVic3",
     "controller": [
         {
             "name": "Vic3Win32",

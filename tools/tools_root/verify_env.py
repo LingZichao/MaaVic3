@@ -23,13 +23,12 @@ from typing import Any
 
 import cv2
 import numpy as np
-
 from maa.controller import Win32Controller
 from maa.define import MaaWin32InputMethodEnum as IM
 from maa.define import MaaWin32ScreencapMethodEnum as SC
 from maa.toolkit import Toolkit
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 OUT_DIR = PROJECT_ROOT / "debug" / "env_check"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

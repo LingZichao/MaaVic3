@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master, dev]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  static-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install Ruff
+        run: pip install "ruff>=0.6"
+
+      - name: Ruff lint
+        run: ruff check agent tools
+
+      - name: Ruff format check
+        run: ruff format --check agent tools
+
+  pipeline-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate JSON syntax
+        run: |
+          python - <<'PY'
+          import json, glob, sys
+          files = []
+          files += glob.glob("assets/resource/pipeline/*.json")
+          files += glob.glob("assets/interface*.json")
+          files += glob.glob("interface*.json")  # 兼容根目录历史位置
+          ok = True
+          for f in sorted(set(files)):
+              try:
+                  json.load(open(f, encoding="utf-8"))
+                  print(f"OK  {f}")
+              except Exception as e:
+                  ok = False
+                  print(f"ERR {f}: {e}")
+          sys.exit(0 if ok else 1)
+          PY
+
+      - name: Validate interface task entries exist in pipeline
+        run: |
+          python - <<'PY'
+          import json, glob, os, sys
+          # 定位 interface.json（assets/ 或根目录）
+          iface_path = "assets/interface.json" if os.path.exists("assets/interface.json") else "interface.json"
+          iface = json.load(open(iface_path, encoding="utf-8"))
+          # 汇总所有 pipeline 任务名
+          names = set()
+          for f in glob.glob("assets/resource/pipeline/*.json"):
+              obj = json.load(open(f, encoding="utf-8"))
+              if isinstance(obj, dict):
+                  names.update(obj.keys())
+          missing = []
+          for task in iface.get("task", []):
+              entry = task.get("entry")
+              if entry and entry not in names:
+                  missing.append(f"{task['name']} -> {entry}")
+          if missing:
+              print("interface.json 中以下 task 的 entry 在 pipeline 中找不到:")
+              for m in missing:
+                  print(f"  - {m}")
+              sys.exit(1)
+          print(f"OK: {len(iface.get('task', []))} 个 task entry 均存在于 pipeline")
+          PY

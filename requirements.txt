@@ -1,0 +1,9 @@
+# MaaVic3 运行依赖
+# 安装: pip install -r requirements.txt
+
+maafw>=5.11.1           # MaaFramework Python 绑定
+opencv-python-headless>=4.10  # 截图保存与分析（headless，无 GUI 依赖）
+numpy>=2.0              # 图像数组运算
+
+# 开发依赖（可选，CI 用）:
+# ruff>=0.6

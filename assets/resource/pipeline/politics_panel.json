@@ -1,0 +1,82 @@
+{
+    "OpenPolitics": {
+        "recognition": "DirectHit",
+        "action": "ClickKey",
+        "key": [112],
+        "post_wait_freezes": 1000,
+        "next": []
+    },
+
+    "ClosePolitics": {
+        "recognition": "DirectHit",
+        "action": "ClickKey",
+        "key": [27],
+        "post_wait_freezes": 1000,
+        "next": []
+    },
+
+    "SwitchPoliticsTab": {
+        "recognition": "DirectHit",
+        "action": "ClickKey",
+        "key": [112],
+        "post_wait_freezes": 800,
+        "next": []
+    },
+
+    "OCR_PoliticsTabs": {
+        "recognition": "OCR",
+        "roi": [150, 108, 1100, 30],
+        "order_by": "Horizontal",
+        "expected": ["概览", "政府", "法律", "机构"],
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_PoliticsGovType": {
+        "recognition": "OCR",
+        "roi": [55, 140, 300, 30],
+        "order_by": "Horizontal",
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_PoliticsLegitimacy": {
+        "recognition": "OCR",
+        "roi": [400, 185, 160, 30],
+        "order_by": "Horizontal",
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_PoliticsRuler": {
+        "recognition": "OCR",
+        "roi": [55, 190, 320, 50],
+        "order_by": "Vertical",
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_PoliticsLoyalistsRadicals": {
+        "recognition": "OCR",
+        "roi": [470, 230, 220, 60],
+        "order_by": "Vertical",
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_PoliticsIGList": {
+        "recognition": "OCR",
+        "roi": [470, 200, 780, 500],
+        "order_by": "Vertical",
+        "action": "DoNothing",
+        "next": []
+    },
+
+    "OCR_PoliticsOverview": {
+        "recognition": "OCR",
+        "roi": [55, 140, 1190, 560],
+        "order_by": "Vertical",
+        "action": "DoNothing",
+        "next": []
+    }
+}

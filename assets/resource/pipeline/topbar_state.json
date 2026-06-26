@@ -104,5 +104,12 @@
         "roi": [415, 29, 35, 20],
         "action": "DoNothing",
         "next": []
+    },
+
+    "OCR_Tooltip": {
+        "recognition": "OCR",
+        "roi": [0, 45, 200, 200],
+        "action": "DoNothing",
+        "next": []
     }
 }

@@ -1,26 +1,37 @@
-# 运行时生成
+# ── 运行时生成 / 缓存 ─────────────────────
 debug/
+debug_roi/
 config/
+.cache/
+*.log
+*.tmp
+*.bak
 
-# Python
+# ── Python ────────────────────────────────
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 *.egg-info/
 .venv/
 venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 
-# IDE
+# ── IDE / 编辑器 ──────────────────────────
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# OS
+# ── OS ───────────────────────────────────
 Thumbs.db
 Desktop.ini
 .DS_Store
 
-# 临时文件
-*.tmp
-*.bak
+# ── 资源缓存（运行时图像识别中间产物）─────
+assets/resource/image/.cache/
